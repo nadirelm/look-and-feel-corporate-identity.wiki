@@ -16,3 +16,8 @@ Ik heb voor deze project een styleguide gemaakt om er voor te zorgen dat alle co
 
 ## Script & CSS
 Ik heb gebruik gemaakt van javascript en de jquery library om het formulier op te bouwen. Daarnaast heb ik gebruik gemaakt van css en daarbij custom properties gebruikt om de CSS te versimpelen.
+`:root{
+    --border: solid 1px #b2b3b5;
+    --bg: #f6f6f6;
+    --text: #000000;
+}`
