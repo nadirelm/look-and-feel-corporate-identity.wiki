@@ -9,3 +9,7 @@ In dit project heb ik gewerkt aan een formulier voor handprint & footprint met a
 - Met deze data kan e.v.t. scores worden berekend (Niet noodzakelijk).
 
 ![](https://github.com/nadirelm/handprint-footprint/blob/main/wiki_img/form.png?raw=true)
+
+## Living styleguide
+Ik heb voor deze project een styleguide gemaakt om er voor te zorgen dat alle componenten op de website hetzelfde zijn.
+**[Living syleguide](https://nadirelm.github.io/look-and-feel-living-styleguide/)**
