@@ -13,3 +13,6 @@ In dit project heb ik gewerkt aan een formulier voor handprint & footprint met a
 ## Living styleguide
 Ik heb voor deze project een styleguide gemaakt om er voor te zorgen dat alle componenten op de website hetzelfde zijn.
 **[Living syleguide](https://nadirelm.github.io/look-and-feel-living-styleguide/)**
+
+## Script & CSS
+Ik heb gebruik gemaakt van javascript en de jquery library om het formulier op te bouwen. Daarnaast heb ik gebruik gemaakt van css en daarbij custom properties gebruikt om de CSS te versimpelen.
