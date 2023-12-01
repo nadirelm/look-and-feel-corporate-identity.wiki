@@ -164,5 +164,8 @@ D. Anders (specificeren a.u.b.)
 
 # Feedback opdrachtgever
 - Eén onderdeel volledig uitwerken is beter dan meerdere onderdelen met minder goede uitwerking.
+Oplossing: Ik heb stappen toegevoegd waar nog niks onder staat die moet ik of aanvullen of verwijderen.
 - Maak een wireflow.
+Oplossing: Ik ga via wireflow een flowchart design maken en opmaken wanneer ik mijn vragen moet stellen in het formulier.
 - website menu inbouwen.
+Ik ga een kleine navigatie menu bouwen zodat de user kan navigeren.
