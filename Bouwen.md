@@ -480,3 +480,5 @@ $(".submit-btn").click(function () {
     }
 });
 `
+## Debug in browser
+![](https://github.com/nadirelm/handprint-footprint/blob/main/wiki_img/form.png?raw=true)
