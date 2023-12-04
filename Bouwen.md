@@ -2,7 +2,7 @@
 
 Bij het bouwen heb ik over verschillende dingen nagedacht. Ik heb vooral nagedacht over hoe ik zo min mogelijk code schijf, maar alsnog wel alle functies erin zitten.
 
-## Eerste stap
+## Eerste stappen
 Ik ben begonnen met het aanmaken van de hoofdpagina die ik index.html heb genoemd.
 In de heading heb ik de volgende files gekoppeld. Stepsform.js en stepform.css. Dit zijn de files die ik nodig heb voor een werkende form met steps.
 
